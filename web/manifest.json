@@ -1,0 +1,11 @@
+{
+  "name": "E-Voting Kepala Desa",
+  "short_name": "E-Voting",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "description": "Aplikasi E-Voting Kepala Desa",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
